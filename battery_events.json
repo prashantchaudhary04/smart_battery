@@ -1,0 +1,22 @@
+{
+  "last_updated": "2026-01-20T23:32:33.356060",
+  "total_events": 2,
+  "events": [
+    {
+      "timestamp": "2026-01-20T23:32:32.744615",
+      "event_type": "DEVICE_ADDED",
+      "device_name": "My Device",
+      "battery_level": 100.0,
+      "message": "Device 'My Device' added to system",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-20T23:32:33.356060",
+      "event_type": "DEVICE_ADDED",
+      "device_name": "My Device",
+      "battery_level": 100.0,
+      "message": "Device 'My Device' added to system",
+      "details": {}
+    }
+  ]
+}

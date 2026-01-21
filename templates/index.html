@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Battery Management</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🔋 Smart Battery Management System</h1>
+
+    <div class="card">
+        <h2 id="device">📱 My Device</h2>
+
+        <div class="battery-box">
+            <div class="battery">
+                <div id="battery-fill"></div>
+            </div>
+            <span id="battery-text">0%</span>
+        </div>
+
+        <p><b>Mode:</b> <span id="mode" class="badge"></span></p>
+        <p><b>Charging:</b> <span id="charging"></span></p>
+        <p><b>Health:</b> <span id="health"></span>%</p>
+
+        <div id="alert" class="alert"></div>
+    </div>
+
+    <div class="controls">
+        <button onclick="setMode('normal')">Normal</button>
+        <button onclick="setMode('heavy')">Heavy</button>
+        <button onclick="setMode('power_saving')">Power Saving</button>
+        <button class="green" onclick="toggleCharge(true)">Start Charging</button>
+        <button class="red" onclick="toggleCharge(false)">Stop Charging</button>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

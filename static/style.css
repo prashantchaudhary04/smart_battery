@@ -1,0 +1,77 @@
+body {
+    background: #0f172a;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.container {
+    width: 400px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.battery-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.battery {
+    width: 200px;
+    height: 35px;
+    border: 3px solid white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#battery-fill {
+    height: 100%;
+    width: 50%;
+    background: limegreen;
+    transition: width 0.5s;
+}
+
+#battery-text {
+    font-size: 20px;
+}
+
+.controls button {
+    margin: 6px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button {
+    background: #334155;
+    color: white;
+}
+
+button.green {
+    background: green;
+}
+
+button.red {
+    background: crimson;
+}
+
+.badge {
+    background: #475569;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+.alert {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #facc15;
+}
